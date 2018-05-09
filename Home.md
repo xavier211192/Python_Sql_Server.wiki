@@ -4,5 +4,5 @@
 
 1. Select Start>>Administrative Tools>>ODBC Data Sources(64-bit)
 2. You must see something like below image
-![](/images/dsn1.PNG)
+![No Image](https://github.com/xavier211192/Python_Sql_Server/blob/master/images/dsn1.PNG)
 
