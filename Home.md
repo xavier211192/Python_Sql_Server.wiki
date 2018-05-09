@@ -4,4 +4,5 @@
 
 1. Select Start>>Administrative Tools>>ODBC Data Sources(64-bit)
 2. You must see something like below image
+![No Image](/images/dn1.png)
 
