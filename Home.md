@@ -17,5 +17,5 @@ this will give you the server name copy paste it the window as shown below
 ![](https://github.com/xavier211192/Python_Sql_Server/blob/master/images/dsn4.PNG)
 6. You can also change the default database; I choose not to select any; by default it is master database
 ![](https://github.com/xavier211192/Python_Sql_Server/blob/master/images/dsn5.PNG)
-7. Move forward and you click finish you should be able to see the dsn created as shown below which you will use in your python code.
+7. Move forward and click finish you should be able to see the dsn created as shown below which you will use in your python code.
 ![](https://github.com/xavier211192/Python_Sql_Server/blob/master/images/dsn6.PNG)
