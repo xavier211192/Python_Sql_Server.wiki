@@ -9,8 +9,8 @@
 3. Click on Add
 ![](https://github.com/xavier211192/Python_Sql_Server/blob/master/images/dsn2.PNG)
 4. Provide a dsn name and add provide your SQL Server name.
-If you do not know the server name go to SQL Server and in a new query window execute following script
-select @@SERVERNAME
+If you do not know the server name go to SQL Server and in a new query window execute following script<br>
+``Select @@SERVERNAME``
 this will give you the server name copy paste it the window as shown below
 ![](https://github.com/xavier211192/Python_Sql_Server/blob/master/images/dsn3.PNG)
 5. You can change the authentication method; but I prefer to leave it at default as below.
